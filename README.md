@@ -1,16 +1,19 @@
-## Hi there 👋
+# Erdal Eren Kızılırmak
 
-<!--
-**erdalerenkizilirmak/erdalerenkizilirmak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD Candidate in Economics.
 
-Here are some ideas to get you started:
+My research focuses on computational social science, social networks, economic inequality, redistributive preferences and agent-based modelling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Research
+
+My doctoral dissertation examines how social networks and relational structures shape economic behaviour in Europe.
+
+My current work includes agent-based modelling of income-stratified social networks and redistributive preferences, research on social-network mechanisms in economic behaviour, occupational skill and knowledge networks, and labour-market inequality and occupational closure.
+
+## Methods and Tools
+
+My work uses Python, agent-based modelling, network analysis, European Social Survey data, Eurostat data and reproducible computational research practices.
+
+## Contact
+
+[eren.kizilirmakq@gmail.com](mailto:eren.kizilirmakq@gmail.com)
